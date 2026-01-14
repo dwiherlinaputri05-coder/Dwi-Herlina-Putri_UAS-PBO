@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="f8f1f757-3461-4e77-aeef-aad6a2593593">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[select * from tangkap]]>
+	</queryString>
+	<field name="id_tangkap" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="alat_tangkap" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="armada" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="jumlah_nelayan" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tahun" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<group name="id_tangkap">
+		<groupExpression><![CDATA[$F{id_tangkap}]]></groupExpression>
+	</group>
+	<group name="alat_tangkap">
+		<groupExpression><![CDATA[$F{alat_tangkap}]]></groupExpression>
+	</group>
+	<group name="jumlah_nelayan">
+		<groupExpression><![CDATA[$F{jumlah_nelayan}]]></groupExpression>
+	</group>
+	<group name="tahun">
+		<groupExpression><![CDATA[$F{tahun}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="55" y="2" width="100" height="20" uuid="f3dc1756-4f80-4bf7-ae73-26144954e6ce"/>
+				<text><![CDATA[id_tangkap]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="203" y="2" width="100" height="20" uuid="2b8d66ee-c975-4ca6-b24b-512a3eac5be3"/>
+				<text><![CDATA[alat_tangkap]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="339" y="2" width="100" height="20" uuid="f37cfdfc-99bb-49e8-8a7c-104ed294f191"/>
+				<text><![CDATA[jumlah_nelayan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="493" y="2" width="100" height="20" uuid="aebde63e-5b3e-426b-9041-794a3211812c"/>
+				<text><![CDATA[tahun]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<textField>
+				<reportElement x="55" y="17" width="100" height="20" uuid="995fb733-0235-4986-9be8-5bef786e1adc"/>
+				<textFieldExpression><![CDATA[$F{id_tangkap}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="203" y="19" width="100" height="20" uuid="7610c5f2-0104-4e40-a7e7-cfcfbc6b0ac6"/>
+				<textFieldExpression><![CDATA[$F{alat_tangkap}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="339" y="18" width="100" height="20" uuid="f03cadfa-02f7-483c-8cfd-cc14bbe1152e"/>
+				<textFieldExpression><![CDATA[$F{jumlah_nelayan}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="493" y="11" width="100" height="20" uuid="d11452c5-2df8-4119-ac54-5f5631150728"/>
+				<textFieldExpression><![CDATA[$F{tahun}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="47f8bfa0-009f-42a5-87ee-d1bf590a41e8">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[select * from ikan]]>
+	</queryString>
+	<field name="id_ikan" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nama_ikan" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="jenis_ikan" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="produksi_tahun" class="java.lang.Double">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="deskripsi" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<group name="nama_ikan">
+		<groupExpression><![CDATA[$F{nama_ikan}]]></groupExpression>
+	</group>
+	<group name="jenis_ikan">
+		<groupExpression><![CDATA[$F{jenis_ikan}]]></groupExpression>
+	</group>
+	<group name="produksi_tahun">
+		<groupExpression><![CDATA[$F{produksi_tahun}]]></groupExpression>
+	</group>
+	<group name="deskripsi">
+		<groupExpression><![CDATA[$F{deskripsi}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="54" y="2" width="100" height="20" uuid="41594df4-a200-444e-942d-3ea2b126b11c"/>
+				<text><![CDATA[nama_ikan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="197" y="2" width="100" height="20" uuid="d15675f1-85c4-4424-a48e-d4691ba730a0"/>
+				<text><![CDATA[jenis_ikan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="350" y="2" width="100" height="20" uuid="a9e0cc38-dd68-4b9b-aeef-c5a78461eacd"/>
+				<text><![CDATA[produksi_tahun]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="517" y="2" width="100" height="20" uuid="d55b8ae5-30b7-4186-9f33-657ce14e2a4a"/>
+				<text><![CDATA[deskripsi]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<textField>
+				<reportElement x="54" y="14" width="100" height="20" uuid="20b86b6a-4f3c-40d3-b0f9-f331d57b86b9"/>
+				<textFieldExpression><![CDATA[$F{nama_ikan}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="197" y="15" width="100" height="20" uuid="bf8b2455-5959-4e53-8adb-61a6c9829026"/>
+				<textFieldExpression><![CDATA[$F{jenis_ikan}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="350" y="24" width="100" height="20" uuid="84f2cee8-866e-4f3e-9cdf-a8a7e4db4fa1"/>
+				<textFieldExpression><![CDATA[$F{produksi_tahun}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="517" y="25" width="100" height="20" uuid="ee8a72f9-9ccd-4425-b99e-6ef9ae2ea581"/>
+				<textFieldExpression><![CDATA[$F{deskripsi}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

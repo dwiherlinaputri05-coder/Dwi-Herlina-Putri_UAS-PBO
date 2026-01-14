@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="b1d0d977-80a4-41a9-8187-e37a72c36881">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[select * from budidaya]]>
+	</queryString>
+	<field name="id_budidaya" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="jenis_budidaya" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="lokasi" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="hasil" class="java.lang.Double">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tahun" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<group name="id_budidaya">
+		<groupExpression><![CDATA[$F{id_budidaya}]]></groupExpression>
+	</group>
+	<group name="jenis_budidaya">
+		<groupExpression><![CDATA[$F{jenis_budidaya}]]></groupExpression>
+	</group>
+	<group name="lokasi">
+		<groupExpression><![CDATA[$F{lokasi}]]></groupExpression>
+	</group>
+	<group name="hasil">
+		<groupExpression><![CDATA[$F{hasil}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="51" y="2" width="100" height="20" uuid="8b51584f-0255-4580-925b-e7ec429aaac1"/>
+				<text><![CDATA[id_budidaya]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="192" y="2" width="100" height="20" uuid="3332483e-5a40-4603-a75e-9203c72e6b33"/>
+				<text><![CDATA[jenis_budidaya]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="343" y="2" width="100" height="20" uuid="cd84f5e6-9b29-46f6-9085-5d22bde04c0e"/>
+				<text><![CDATA[lokasi]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="472" y="2" width="100" height="20" uuid="65a2062e-889b-4d14-9f5e-831e15df9ad2"/>
+				<text><![CDATA[hasil]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<textField>
+				<reportElement x="51" y="16" width="100" height="20" uuid="26c2d911-c2d4-4bff-89a8-207feb0584b1"/>
+				<textFieldExpression><![CDATA[$F{id_budidaya}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="192" y="24" width="100" height="20" uuid="657ec7a8-a530-4e92-a342-3150633e6c55"/>
+				<textFieldExpression><![CDATA[$F{jenis_budidaya}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="343" y="23" width="100" height="20" uuid="d50e4693-a356-4cbb-8f46-0657aee09b79"/>
+				<textFieldExpression><![CDATA[$F{lokasi}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="472" y="23" width="100" height="20" uuid="99438114-f738-4e16-a2e6-e0bcee118366"/>
+				<textFieldExpression><![CDATA[$F{hasil}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
